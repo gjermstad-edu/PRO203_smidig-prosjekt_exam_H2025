@@ -1,11 +1,25 @@
 # Eksamen i PRO203  Smidig prosjekt høsten 2025
 
-> **Periode:** 24. oktober 2025 – 13. november 2025
+> **Periode:** 24. november - 19. desember 2025
 >
 > **Eksamensform:** Mappeeksamen i gruppe 
 >
 > **Karakter: A**
 
+---
+
+## Om prosjektet
+Dette er vår gruppebesvarelse i faget **Smidig prosjekt** ved Høyskolen Kristiania (5. semester). Eksamen var en større mappeoppgave som bestod av 4 deler + vedlegg (_ikke alle filer er lastet opp i dette repost_).
+
+Vi var en stor gruppe på åtte studenter:
+* [Kenneth A. Bettum Gjermstad](https://github.com/gjermstad-edu) (meg)
+* [Anja Heuer-Krutak](https://github.com/anjacloud)
+* [Kim Andy Ystebø](https://github.com/Opkimmi)
+* [Andrea Isaksen Strømmen](https://github.com/andreastrommen03)
+* [Cathrine Straume Steiner](https://github.com/CatSte)
+* [Lars-Even Stubberud Andersen](https://github.com/Lars-Even)
+* [Carl-Eirik Dahl Johnsen](https://github.com/Pixel-viking)
+* [Ruben Vareide](https://github.com/Rubenough)
 
 ---
 
